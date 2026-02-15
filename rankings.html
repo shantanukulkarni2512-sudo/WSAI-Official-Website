@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WSAI Official World Rankings</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* HEADER */
+header {
+    background-color: #111;
+    color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* MAIN CONTAINER */
+.container {
+    padding: 60px 50px;
+}
+
+h2 {
+    margin-bottom: 30px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #222;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* TITLE BADGE */
+.badge {
+    position: relative;
+    display: inline-block;
+    background-color: #c40000;
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
+/* TOOLTIP */
+.badge::after {
+    content: attr(data-title);
+    position: absolute;
+    bottom: 130%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #c40000;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    white-space: nowrap;
+    font-size: 12px;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.08s ease-in-out;
+    z-index: 1000;
+}
+
+/* TOOLTIP ARROW */
+.badge::before {
+    content: "";
+    position: absolute;
+    bottom: 115%;
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 6px;
+    border-style: solid;
+    border-color: #c40000 transparent transparent transparent;
+    opacity: 0;
+    transition: opacity 0.08s ease-in-out;
+}
+
+/* SHOW TOOLTIP INSTANTLY */
+.badge:hover::after,
+.badge:hover::before {
+    opacity: 1;
+}
+
+/* CHAMPION ROW */
+.champion {
+    background-color: black;
+    color: white;
+    font-weight: bold;
+}
+
+.champion td {
+    color: white;
+}
+
+/* GOLD BADGE FOR CHAMPION */
+.champion .badge {
+    background-color: gold;
+    color: black;
+}
+
+.champion .badge::after {
+    background-color: gold;
+    color: black;
+}
+
+.champion .badge::before {
+    border-color: gold transparent transparent transparent;
+}
+
+/* FOOTER */
+footer {
+    background-color: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>WSAI Federation</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="rankings.html">World Rankings</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>WSAI Official World Rankings</h2>
+
+    <table>
+        <tr>
+            <th>Rank</th>
+            <th>Name</th>
+            <th>Rating</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>
+                <span class="badge" data-title="Super Master">SM</span>
+                Ankan Banerjee
+            </td>
+            <td>3977</td>
+        </tr>
+
+        <tr class="champion">
+            <td>2</td>
+            <td>
+                <span class="badge" data-title="Super Master">SM</span>
+                👑 Aditya Raikar (World Champion)
+            </td>
+            <td>3889</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>
+                <span class="badge" data-title="Super Master">SM</span>
+                Ojas Chavan
+            </td>
+            <td>3558</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>
+                <span class="badge" data-title="Master">M</span>
+                Rishil Mathew
+            </td>
+            <td>3431</td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>
+                <span class="badge" data-title="Master">M</span>
+                Arnav Bhuwad
+            </td>
+            <td>3344</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>
+                <span class="badge" data-title="Expert">E</span>
+                Sai Swaroop Mishra
+            </td>
+            <td>2880</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>
+                <span class="badge" data-title="Expert">E</span>
+                Shantanu Said
+            </td>
+            <td>2763</td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>
+                <span class="badge" data-title="Intermediate">IN</span>
+                Dhruv Poojary
+            </td>
+            <td>2391</td>
+        </tr>
+
+        <tr>
+            <td>9</td>
+            <td>
+                <span class="badge" data-title="Intermediate">IN</span>
+                Archish Kulkarni
+            </td>
+            <td>2278</td>
+        </tr>
+
+        <tr>
+            <td>10</td>
+            <td>
+                <span class="badge" data-title="Intermediate">IN</span>
+                Abhijay Ilag
+            </td>
+            <td>2269</td>
+        </tr>
+
+        <tr>
+            <td>11</td>
+            <td>
+                <span class="badge" data-title="Intermediate">IN</span>
+                Kuvam Tibude
+            </td>
+            <td>2210</td>
+        </tr>
+
+        <tr>
+            <td>12</td>
+            <td>
+                <span class="badge" data-title="Intermediate">IN</span>
+                Arnav Patil
+            </td>
+            <td>2198</td>
+        </tr>
+
+        <tr>
+            <td>13</td>
+            <td>Rituwik Kadam</td>
+            <td>1700</td>
+        </tr>
+
+        <tr>
+            <td>14</td>
+            <td>Aadi Fursule</td>
+            <td>1499</td>
+        </tr>
+
+    </table>
+</div>
+
+<footer>
+    © 2026 WSAI Federation. All rights reserved.
+</footer>
+
+</body>
+</html>
